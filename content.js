@@ -88,7 +88,14 @@ window.CONTENT = {
       { src: 'photos/shell-bag.jpg', caption: '', place: '', date: '', w: 1133, h: 1700, alt: 'A hand holding a cream crochet shell bag in the forest' },
       { src: 'photos/red-van.jpg', caption: '', place: '', date: '', w: 1133, h: 1700, alt: 'A red van and palm trees below a mountain in low cloud' },
       { src: 'photos/green-ridge.jpg', caption: '', place: '', date: '', w: 1275, h: 1700, alt: 'Green ridges under heavy cloud' },
-      { src: 'photos/overlook.jpg', caption: '', place: '', date: '', w: 1275, h: 1700, alt: 'Someone seen from behind, looking out over a canyon in the rain' }
+      { src: 'photos/overlook.jpg', caption: '', place: '', date: '', w: 1275, h: 1700, alt: 'Someone seen from behind, looking out over a canyon in the rain' },
+      { src: 'photos/balcony-sail.jpg', caption: '', place: '', date: '', w: 1133, h: 1700, alt: 'A red and yellow sailboat on green water, seen from a dark balcony with two chairs' },
+      { src: 'photos/golden-palms.jpg', caption: '', place: '', date: '', w: 1700, h: 1133, alt: 'Palm trees and a calm ocean at golden sunset' },
+      { src: 'photos/windswept.jpg', caption: '', place: '', date: '', w: 1700, h: 1133, alt: 'Windblown palms above a row of surfboards, with sailboats on the water' },
+      { src: 'photos/blue-evening.jpg', caption: '', place: '', date: '', w: 1700, h: 1133, alt: 'Surfers and sailboats on blue water beyond a palm-lined beach' },
+      { src: 'photos/palm-road.jpg', caption: '', place: '', date: '', w: 1700, h: 1133, alt: 'A palm-lined road toward green mountains, seen through a windshield' },
+      { src: 'photos/fallen-fruit.jpg', caption: '', place: '', date: '', w: 1133, h: 1700, alt: 'Small green fruit scattered along a sunlit path beside stones' },
+      { src: 'photos/mountain-light.jpg', caption: '', place: '', date: '', w: 1133, h: 1700, alt: 'Bright clouds over a green mountain, with a white gazebo on the pond below' }
     ]
   },
 
@@ -177,7 +184,7 @@ Value.
 Look within,
 A cloud hovering over the wanderlust
 
-Aimlessly wandering into the vast forest of thoughts 💭
+Aimlessly wandering into the vast forest of thoughts
 
 When deep down,
 You can clearly see what your heart truly desires.
